@@ -64,5 +64,12 @@ const proyectos = [
     url: "https://thiagodann077-byte.github.io/rammawiki/",
     cover: "linear-gradient(135deg, #a17b43, #e3c27f)",
     simbolo: "★"
+  },
+  {
+    nombre: "Sharif Araoz",
+    titulo: "Alianza Basquet",
+    url: "https://felipemischis.github.io/Proyecto-sharif/",
+    cover: "linear-gradient(135deg, #348d86, #91d1b0)",
+    simbolo: "↗"
   }
 ];
