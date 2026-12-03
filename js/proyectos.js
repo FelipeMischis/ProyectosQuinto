@@ -71,5 +71,12 @@ const proyectos = [
     url: "https://felipemischis.github.io/Proyecto-sharif/",
     cover: "linear-gradient(135deg, #348d86, #91d1b0)",
     simbolo: "↗"
+  },
+  {
+    nombre: "Abi Martinez",
+    titulo: "Lali",
+    url: "http://felipemischis.github.io/ProyectoAbi2/",
+    cover: "linear-gradient(135deg, #348d86, #91d1b0)",
+    simbolo: "↗"
   }
 ];
