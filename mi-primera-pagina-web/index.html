@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exposición de proyectos web de 5.º año.">
+  <meta name="theme-color" content="#171625">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mi primera página web | 5.º año">
+  <meta property="og:description" content="Ideas que se transformaron en sitios web. Conocé los proyectos de 5.º año.">
+  <meta property="og:locale" content="es_AR">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>Mi primera página web | 5.º año</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/proyectos.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span>5.º año <span class="brand-muted">/ Desarrollo web</span></span>
+    </a>
+    <a class="header-link" href="#proyectos">Ver proyectos <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> MUESTRA DE PROYECTOS · <span data-anio>2026</span></p>
+        <h1>Mi primera<br><span>página web.</span></h1>
+        <p class="hero-description">
+          Ideas que se transformaron en sitios web. Conocé los proyectos que crearon
+          nuestros estudiantes de 5.º año usando HTML y CSS.
+        </p>
+        <a class="primary-button" href="#proyectos">Explorar proyectos <span aria-hidden="true">↓</span></a>
+        <div class="hero-note"><span class="note-line"></span> Hecho por estudiantes. Compartido con orgullo.</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="code-card">
+          <div class="code-card-top"><i></i><i></i><i></i><span>mi-pagina.html</span></div>
+          <div class="code-lines">
+            <p><b class="code-purple">&lt;html</b> <b class="code-blue">lang</b>=<em>"es"</em><b class="code-purple">&gt;</b></p>
+            <p class="indent"><b class="code-purple">&lt;h1&gt;</b></p>
+            <p class="indent-two">¡Hola, mundo!</p>
+            <p class="indent"><b class="code-purple">&lt;/h1&gt;</b></p>
+            <p><b class="code-purple">&lt;/html&gt;</b></p>
+          </div>
+          <div class="code-cursor"></div>
+        </div>
+        <div class="floating-tag tag-html">HTML <span>●</span></div>
+        <div class="floating-tag tag-css">CSS <span>✳</span></div>
+        <div class="spark spark-one">✳</div><div class="spark spark-two">✦</div>
+      </div>
+      <a class="scroll-cue" href="#proyectos" aria-label="Bajar a proyectos">SCROLL <span>↓</span></a>
+    </section>
+
+    <section class="projects-section" id="proyectos">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark-eyebrow">LA GALERÍA</p>
+          <h2>Conocé sus<br><span>creaciones.</span></h2>
+        </div>
+        <p class="section-intro">Cada sitio tiene una idea y muchas horas de aprendizaje detrás. Elegí uno para visitarlo.</p>
+      </div>
+
+      <div class="gallery-toolbar">
+        <span id="project-count">PROYECTOS DESTACADOS</span>
+        <span class="gallery-line"></span>
+        <span class="gallery-year">5.º AÑO <b>·</b> <span data-anio>2026</span></span>
+      </div>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      <p class="gallery-footer">¿Tu proyecto también está acá? <span>¡Compartilo con la clase!</span></p>
+    </section>
+
+    <section class="closing">
+      <div class="closing-symbol">&lt;/&gt;</div>
+      <p class="eyebrow">EL PRIMER PASO</p>
+      <h2>Esto recién<br><span>empieza.</span></h2>
+      <p>Hoy una página web. Mañana, todo lo que se animen a crear.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>5.º año · Mi primera página web</span>
+    <span>Una muestra de aprendizaje <b>✳</b></span>
+  </footer>
+</body>
+</html>
